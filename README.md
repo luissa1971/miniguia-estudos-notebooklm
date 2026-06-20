@@ -81,7 +81,7 @@ Aprendizado
 
 A comparação facilitou a visualização das diferenças entre os dois instrumentos.
 
-Dificuldades Encontradas (Troubleshooting)
+Dificuldades Encontradas 
 Problema 1
 
 Respostas muito genéricas.
@@ -165,23 +165,23 @@ Conjunto de práticas para garantir conformidade legal nas operações logístic
 Prompts Reutilizáveis
 Revisão Rápida
 
-"Resuma os principais pontos sobre [tema] em até 10 tópicos."
+"Resuma os principais pontos sobre CIOE e vale pedágio em até 10 tópicos."
 
 Comparação
 
-"Compare [conceito A] e [conceito B] em formato de tabela."
+"Compare CIOT e Vale pedágio em formato de tabela."
 
 Auditoria
 
-"Quais são os riscos legais e operacionais relacionados a [tema]?"
+"Quais são os riscos legais e operacionais relacionados a CIOT?"
 
 Especialista
 
-"Atue como auditor de transporte e explique os principais pontos de atenção sobre [tema]."
+"Atue como auditor de transporte e explique os principais pontos de atenção sobre nova legislação ANTT."
 
 Simulação
 
-"Crie um caso prático envolvendo [tema] e explique como resolvê-lo."
+"Crie um caso prático envolvendo vale edágio e explique como resolvê-lo."
 
 Conclusão
 
